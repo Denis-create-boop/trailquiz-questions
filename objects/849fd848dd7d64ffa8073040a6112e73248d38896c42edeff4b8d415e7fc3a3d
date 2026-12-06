@@ -1,0 +1,10 @@
+{
+  "stories": [
+    {
+      "id": "story-002",
+      "title": "Тайна затерянного мира",
+      "cover": "story-002-cover.png",
+      "expeditions": []
+    }
+  ]
+}
