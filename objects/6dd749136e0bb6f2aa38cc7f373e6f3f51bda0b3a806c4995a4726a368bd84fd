@@ -1,0 +1,7 @@
+{
+  "questionRatings": {
+    "enabled": true,
+    "endpoint": "https://trailquiz-feedback.denisss-pereverzev.workers.dev/ratings",
+    "syncMinutes": 15
+  }
+}
