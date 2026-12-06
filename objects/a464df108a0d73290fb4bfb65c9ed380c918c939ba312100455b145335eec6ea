@@ -1,0 +1,16 @@
+{
+  "stories": [
+    {
+      "id": "story-002",
+      "title": "Тайна затерянного мира",
+      "cover": "story-002-cover.png",
+      "expeditions": []
+    },
+    {
+      "id": "story-003",
+      "title": "За горизонтом времени",
+      "cover": "story-003-cover.png",
+      "expeditions": []
+    }
+  ]
+}
