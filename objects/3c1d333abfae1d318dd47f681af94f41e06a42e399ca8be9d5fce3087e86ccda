@@ -1,0 +1,20 @@
+{
+  "questionRatings": {
+    "enabled": true,
+    "endpoint": "https://trailquiz-feedback.denisss-pereverzev.workers.dev/ratings",
+    "syncMinutes": 15,
+    "delayMs": 2000
+  },
+  "timings": {
+    "answerMs": 1000
+  },
+  "footsteps": {
+    "enabled": true,
+    "durationMs": 3000,
+    "delayMs": 500,
+    "fadeMs": 350
+  },
+  "bookReader": {
+    "paddingDp": 16
+  }
+}
