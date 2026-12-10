@@ -1,0 +1,4 @@
+# Атрибуция фотографий — «Тропа знаний»
+
+- [Emma Watson 2013.jpg](https://commons.wikimedia.org/wiki/File:Emma_Watson_2013.jpg) — Georges Biard, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Изменения: пропорциональное масштабирование при необходимости, нейтральное поле 16:9 и экспорт в JPEG. Адаптация распространяется по той же лицензии. SHA-256: `57c602e14f9e63cb5341147f57aea1522a8aa4970d80281a1e21f46f8bcc4dc6`.
+- [Pierce Brosnan Berlinale 2014 - 02.jpg](https://commons.wikimedia.org/wiki/File:Pierce_Brosnan_Berlinale_2014_-_02.jpg) — Sebaso, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Изменения: пропорциональное масштабирование при необходимости, нейтральное поле 16:9 и экспорт в JPEG. Адаптация распространяется по той же лицензии. SHA-256: `36261af3ac5e713691be861fb3c4f414db4648f8e71700f2f28492f84fb80671`.
