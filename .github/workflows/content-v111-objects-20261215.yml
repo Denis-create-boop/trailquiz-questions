@@ -1,0 +1,31 @@
+name: Materialize verified v111 object outside the live channel
+on:
+  push:
+    branches: [content-v111-objects-20261215]
+    paths: [.github/workflows/content-v111-objects-20261215.yml]
+permissions:
+  contents: write
+jobs:
+  verify-object:
+    if: github.repository == 'Denis-create-boop/trailquiz-questions' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Verify the exact bytes and commit only to staging
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = 'refs/heads/content-v111-objects-20261215'
+          printf '%s  %s\n' '6c00f956ebd086f09f18fe3441c9242a33ab1f68a05931bea8dd44bd0d1f9e1e' staging/bank-v111.jsonl.gz | sha256sum --check
+          h=be2ee585de5430ed95757b6e6dbb5553c3b57d5a38adc1588cc42a6a0fd2696d
+          mkdir -p objects
+          gzip -dc staging/bank-v111.jsonl.gz > "objects/$h"
+          printf '%s  %s\n' "$h" "objects/$h" | sha256sum --check
+          test "$(wc -c < "objects/$h")" -eq 16295789
+          test "$(git hash-object "objects/$h")" = 3e81affe83ebee8b1ae61d81b8add28aeaf6ba9c
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add "objects/$h"
+          git commit -m "Materialize exact bank v111 object, no live manifest change"
+          git push origin "HEAD:refs/heads/content-v111-objects-20261215"
